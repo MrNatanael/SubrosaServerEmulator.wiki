@@ -18,7 +18,7 @@ The server will automatically generate a `config.json` file.
 
 ## 3. Configure the Server
 
-Edit `config.json` according to the [Config.json](Hosting/ConfigJson) guide.
+Edit `config.json` according to the [Config.json](Hosting-ConfigJson) guide.
 
 ## 4. Start the Server
 

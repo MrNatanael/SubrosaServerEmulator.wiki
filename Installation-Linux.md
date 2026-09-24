@@ -25,7 +25,7 @@ For example:
 
 ## 3. Configure the Intercept
 
-Configure `intercept.cfg` according to the [Intercept Configuration](Installation/Intercept-Configuration) guide.
+Configure `intercept.cfg` according to the [Intercept Configuration](Installation-Intercept-Configuration) guide.
 
 ## 4. Launch the Client
 

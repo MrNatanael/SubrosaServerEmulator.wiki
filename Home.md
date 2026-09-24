@@ -8,15 +8,15 @@ This project provides an alternative master server and web server for [Sub Rosa]
 
 * [Installation](Installation) — Set up the client or dedicated server.
 
-  * [Linux](Installation/Linux)
-  * [Windows](Installation/Windows)
-  * [Intercept Configuration](Installation/Intercept-Configuration)
+  * [Linux](Installation-Linux)
+  * [Windows](Installation-Windows)
+  * [Intercept Configuration](Installation-Intercept-Configuration)
 
 * [Hosting](Hosting) — Set up your own master server.
 
-  * [With Docker](Hosting/WithDocker)
-  * [Without Docker](Hosting/WithoutDocker)
-  * [Config File](Hosting/ConfigJson)
+  * [With Docker](Hosting-WithDocker)
+  * [Without Docker](Hosting-WithoutDocker)
+  * [Config File](Hosting-ConfigJson)
 
 ## Releases
 

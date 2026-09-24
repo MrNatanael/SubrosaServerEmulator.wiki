@@ -20,7 +20,7 @@ cd docker
 cp default.config.json config.json
 ```
 
-Edit `config.json` according to the [Config.json](Hosting/ConfigJson) guide.
+Edit `config.json` according to the [Config.json](Hosting-ConfigJson) guide.
 
 ## 3. Start the Server
 
