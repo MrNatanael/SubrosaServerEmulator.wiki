@@ -14,9 +14,9 @@ This project provides an alternative master server and web server for [Sub Rosa]
 
 * [Hosting](Hosting) — Set up your own master server.
 
-  * [With Docker](Hosting-WithDocker)
-  * [Without Docker](Hosting-WithoutDocker)
-  * [Config File](Hosting-ConfigJson)
+  * [With Docker](Hosting-With-Docker)
+  * [Without Docker](Hosting-Without-Docker)
+  * [Config File](Hosting-Config-Json)
 
 ## Releases
 

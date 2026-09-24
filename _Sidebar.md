@@ -8,6 +8,6 @@
 ## Hosting
 
 - [Hosting](Hosting)
-  - [With Docker](Hosting-WithDocker)
-  - [Without Docker](Hosting-WithoutDocker)
-  - [Config File](Hosting-ConfigJson)
+  - [With Docker](Hosting-With-Docker)
+  - [Without Docker](Hosting-Without-Docker)
+  - [Config File](Hosting-Config-Json)

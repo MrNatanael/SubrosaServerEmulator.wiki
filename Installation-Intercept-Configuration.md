@@ -19,7 +19,7 @@ If you are self-hosting the master server, use the following values from `config
 * `master_public_ip`
 * `web_server_listen_port`
 
-See the [Config.json](Hosting-ConfigJson) guide for more information about these settings.
+See the [Config.json](Hosting-Config-Json) guide for more information about these settings.
 
 Your `intercept.cfg` should be configured as follows:
 
